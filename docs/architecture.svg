@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="748" height="538" viewBox="0 0 748 538" role="img" aria-labelledby="title description">
+  <title id="title">Mahalanobis vs. Euclidean distance · Architecture and data flow</title>
+  <desc id="description">mahalanobis.py cov, whitening, distance, chi2 → demo_distances.py equal Euclidean, unequal Mahalanobis. mahalanobis.py cov, whitening, distance, chi2 → demo_outliers.py chi-square outlier cutoff. mahalanobis.py cov, whitening, distance, chi2 → demo_knn.py kNN metric comparison. demo_distances.py equal Euclidean, unequal Mahalanobis → distance_contours.png. demo_outliers.py chi-square outlier cutoff → outliers.png.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+  </defs>
+  <rect x="1" y="1" width="746" height="536" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M406,99.37 C406,109.08 406,119.4 406,129.5" class="edge-bg"/><path d="M406,99.37 C406,109.08 406,119.4 406,129.5" class="edge"/><polygon class="arrow" points="409.61,129.31 406,139.61 402.4,129.31"/></g>
+    <g class="gray"><path d="M292.49,99.23 C274.55,111.46 257.99,126.29 246,144 220.26,182.03 214.98,234.82 215.26,273.57" class="edge-bg"/><path d="M292.49,99.23 C274.55,111.46 257.99,126.29 246,144 220.26,182.03 214.98,234.82 215.26,273.57" class="edge"/><polygon class="arrow" points="218.86,273.36 215.51,283.74 211.65,273.54"/></g>
+    <g class="gray"><path d="M500.21,99.25 C605.05,159.9 750.4,267.29 675,364.01 653.09,392.11 577.89,412.06 505.23,425.25" class="edge-bg"/><path d="M500.21,99.25 C605.05,159.9 750.4,267.29 675,364.01 653.09,392.11 577.89,412.06 505.23,425.25" class="edge"/><polygon class="arrow" points="505.87,428.79 495.11,427.03 504.62,421.69"/></g>
+    <g class="gray"><path d="M450.65,243.47 C461.97,255.89 474.06,269.15 485.13,281.29" class="edge-bg"/><path d="M450.65,243.47 C461.97,255.89 474.06,269.15 485.13,281.29" class="edge"/><polygon class="arrow" points="487.63,278.67 491.9,288.71 482.3,283.53"/></g>
+    <g class="gray"><path d="M178.54,364.33 C165.11,376.72 150.07,390.6 136.24,403.35" class="edge-bg"/><path d="M178.54,364.33 C165.11,376.72 150.07,390.6 136.24,403.35" class="edge"/><polygon class="arrow" points="138.86,405.84 128.84,410.17 133.97,400.54"/></g>
+    <g class="ink"><rect class="node" x="261.5" y="0" width="289" height="99" rx="14"/><circle class="well" cx="292.5" cy="49.5" r="20"/><use xlink:href="#i-code" transform="translate(279.3,36.3) scale(.55)"/><text x="427" y="32.5" class="main">mahalanobis.py</text><text x="427" y="55.5" class="sub">cov, whitening, distance,</text><text x="427" y="78.5" class="sub">chi2</text></g>
+    <g class="blue"><rect class="node" x="260" y="144" width="292" height="99" rx="14"/><circle class="well" cx="291" cy="193.5" r="20"/><use xlink:href="#i-code" transform="translate(277.8,180.3) scale(.55)"/><text x="427" y="176.5" class="main">demo_distances.py</text><text x="427" y="199.5" class="sub">equal Euclidean, unequal</text><text x="427" y="222.5" class="sub">Mahalanobis</text></g>
+    <g class="blue"><rect class="node" x="76" y="288.01" width="286" height="76" rx="14"/><circle class="well" cx="107" cy="326.01" r="20"/><use xlink:href="#i-code" transform="translate(93.8,312.81) scale(.55)"/><text x="240" y="320.51" class="main">demo_outliers.py</text><text x="240" y="343.51" class="sub">chi-square outlier cutoff</text></g>
+    <g class="violet"><rect class="node" x="207" y="409.01" width="284" height="76" rx="14"/><circle class="well" cx="238" cy="447.01" r="20"/><use xlink:href="#i-scale" transform="translate(224.8,433.81) scale(.55)"/><text x="370" y="441.51" class="main">demo_knn.py</text><text x="370" y="464.51" class="sub">kNN metric comparison</text></g>
+    <g class="green"><rect class="node" x="389" y="292.01" width="272" height="68" rx="14"/><circle class="well" cx="420" cy="326.01" r="20"/><use xlink:href="#i-db" transform="translate(406.8,312.81) scale(.55)"/><text x="546" y="332.01" class="main">distance_contours.png</text></g>
+    <g class="green"><rect class="node" x="0" y="413.01" width="180" height="68" rx="14"/><circle class="well" cx="31" cy="447.01" r="20"/><use xlink:href="#i-db" transform="translate(17.8,433.81) scale(.55)"/><text x="111" y="453.01" class="main">outliers.png</text></g>
+  </g>
+</svg>
